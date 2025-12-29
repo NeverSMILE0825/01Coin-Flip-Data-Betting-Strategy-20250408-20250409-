@@ -1,0 +1,176 @@
+Table 1 Data: Flip 80:
+
+1. HHH
+2. T
+3. H
+4. T
+5. H
+6. TTTT
+7. H
+8. TTTT
+9. HHHH
+10. T
+11. H
+12. T
+13. H
+14. TTT
+15. HH
+16. TT
+17. H
+18. TT
+19. HHH
+20. T
+21. HHH
+22. T
+23. H
+24. TT
+25. H
+26. T
+27. HHH
+28. TTTT
+29. H
+30. TT
+31. HH
+32. TT
+33. H
+34. T
+35. HH
+36. T
+37. HH
+38. T
+39. HHHHHH
+40. TTTT
+41. H
+
+b. MONEY BOX
+Level 1 bets: $25a / $25b /$25c / $25d
+Level 2 bets: $100a / $100b / $100c / $100d
+Level 3 bets:: $400a / $400b
+
+Section 4: Data display
+Wrong guesses: 9
+Correct guesses 11
+PROFIT BOX Money Made: $125
+Most wrong guesses in a row: 3
+Most correct guesses in a row: 4
+===================================================
+Table 2 Data: Flip 80:
+
+1. T
+2. H
+3. T
+4. HH
+5. TT
+6. H
+7. T
+8. H
+9. TTT
+10. H
+11. T
+12. H
+13. T
+14. H
+15. T
+16. H
+17. TTTTT
+18. HH
+19. TTT
+20. H
+21. TT
+22. HHH
+23. TT
+24. H
+25. T
+26. H
+27. T
+28. HH
+29. T
+30. HH
+31. T
+32. H
+33. T
+34. H
+35. TTTT
+36. HH
+37. T
+38. HH
+39. TT
+40. HHH
+41. TT
+42. HHHH
+43. T
+44. H
+45. T
+46. HHHHHH
+
+b. MONEY BOX
+Level 1 bets: $25c / $25d
+Level 2 bets: $100a / $100b / $100c / $100d
+Level 3 bets:: $400a / $400b
+
+Section 4: Data display
+Wrong guesses: 6
+Correct guesses 14
+PROFIT BOX Money Made: $200
+Most wrong guesses in a row: 3
+Most correct guesses in a row: 7
+===================================================
+Table 3 Data: Flip 80:
+
+1. T
+2. H
+3. T
+4. H
+5. T
+6. HH
+7. TTTTTT
+8. H
+9. TT
+10. H
+11. TT
+12. H
+13. TTTTTT
+14. H
+15. T
+16. H
+17. T
+18. H
+19. TTT
+20. HH
+21. TT
+22. H
+23. T
+24. H
+25. T
+26. H
+27. T
+28. H
+29. TTT
+30. H
+31. T
+32. HH
+33. TT
+34. HH
+35. TT
+36. HH
+37. T
+38. H
+39. TT
+40. HHH
+41. TTTTTTTTT
+42. HH
+43. T
+44. H
+
+b. MONEY BOX
+Level 1 bets: $25c / $25d
+Level 2 bets: $100a / $100b / $100c / $100d
+Level 3 bets:: $400a / $400b
+
+Section 4: Data display
+Wrong guesses: 7
+Correct guesses 13
+PROFIT BOX Money Made: $150
+Most wrong guesses in a row: 2
+Most correct guesses in a row: 5
+===================================================

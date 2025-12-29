@@ -1,0 +1,42 @@
+This is just for $5 only but in return I will give you a good detailed 5 star feedback.
+
+Project description:
+This will be divided into 4 sections
+
+Section 1:
+a. "Enter How many coin flips total?"
+b. The bot will bet on the side
+
+Section 2: Visual Display of Coin Flips Data
+row a. TTT
+row b. H
+row c. TTTTTTT
+row d. HHH
+row e. T
+row f. H
+
+Section 3: Computer Algo Betting
+a. Logic: Computer will bet that for every 20 coin flips, there will be at least 5 single streaks on average.
+Example 1: if its on the 10th round and no single streak has formed, it will bet that it is due to form a single streak.
+Example 2. if there are already 6 single streaks by the 10th coin flip, it won't be that anymore single streak will form. This means it will skip flips
+
+b. MONEY BOX
+Level 1 bets: $25a / $25b /$25c / $25d
+Level 2 bets: $100a / $100b / $100c / $100d
+Level 3 bets:: $400a / $400b
+
+Explanation of above:
+Starting money $1300 ( 25 + 25 + 25 + 25 + 100 + 100 + 100 + 100 + 400 + 400 )
+
+So for each wrong answer the bot guesses, $25 is deducted from the MONEY BOX. After the bot uses all the chips on the LEVEL 1 it will start using the level 2 chips. Once the bot uses up all the Level 2 bets, it will start using $400 chips on the level 3 bets
+
+The betting amount goes back to row 1 if the the money in the MONEY BOX is restored to $1300 again. I might need to show you this visually. It is like a mini martingale. Any correct guesses when the MONEY BOX is full, $25 will be added to the PROFIT BOX"
+
+
+
+Section 4: Data display
+Wrong guesses:
+Correct guesses
+PROFIT BOX Money Made:
+Most wrong guesses in a row:
+Most correct guesses in a row:

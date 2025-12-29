@@ -1,0 +1,4 @@
+total correct and incorrect guesses: 38, 22
+total profit made: 475
+longest_wrong_streak in a row: 3
+longest_correct_streak in a row: 7
